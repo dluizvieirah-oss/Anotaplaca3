@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AnotaPlaca</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b3d91">
+<style>
+:root{color-scheme:light dark}*{box-sizing:border-box}
+body{font:16px system-ui,sans-serif;margin:0 auto;max-width:520px;padding:12px}
+input,button{font:inherit;padding:12px;border-radius:8px;border:1px solid #888}
+input{width:100%;margin-bottom:8px}
+#placa{font:700 36px monospace;text-align:center;text-transform:uppercase;border:3px solid #000;border-top:18px solid #0b3d91;background:#fff;color:#000}
+#mic{width:100%;font-size:22px;background:#0b3d91;color:#fff;margin-bottom:8px}#mic.on{background:#b00020}
+.r{display:flex;gap:8px}.r button{flex:1}
+li{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #8886}
+ul{padding:0}li div{flex:1}li b{font:700 24px monospace}li input{width:24px;height:24px;margin:0}
+.ok div{opacity:.45;text-decoration:line-through}
+</style></head><body>
+<input id="local" placeholder="Local da infração (vale para as próximas)">
+<input id="placa" placeholder="ABC1D23" maxlength="8" autocomplete="off">
+<p id="msg" role="status">Toque no microfone e dite a placa.</p>
+<button id="mic">🎤 Falar placa</button>
+<div class="r"><button id="salvar">Salvar</button><button id="limpar">Limpar campo</button></div>
+<ul id="lista"></ul>
+<div class="r"><button id="enviar">Compartilhar lista</button><button id="apagar">Apagar tudo</button></div>
+<script src="app.js"></script></body></html>
